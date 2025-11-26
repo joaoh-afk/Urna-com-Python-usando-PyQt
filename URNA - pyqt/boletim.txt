@@ -1,0 +1,18 @@
+=== BOLETIM DE URNA ===
+Total de Eleitores que compareceram: 1
+
+--- Deputado Federal ---
+José da Silva (PTB): 1 votos (100.00%)
+
+--- Deputado Estadual ---
+Antônio MG (PMD): 1 votos (100.00%)
+
+--- Senador ---
+Ronaldo SP (GDS): 1 votos (100.00%)
+
+--- Governador ---
+Gabriel MG (UNI): 1 votos (100.00%)
+
+--- Presidente ---
+Paulo da Cunha (PXB): 1 votos (100.00%)
+
